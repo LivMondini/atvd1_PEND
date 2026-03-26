@@ -1,0 +1,49 @@
+.footer {
+  background-color: rgb(12, 12, 83);
+  padding: 50px 15% 30px;
+  width: 100%;
+}
+
+.footer__container {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  /* flex-direction: column; */
+  gap: 10px;
+}
+
+.footer__text {
+  width: 100%;
+  height: 100%;
+}
+.footer__text p {
+  margin-top: 30px;
+  color: #ffff;
+}
+
+.footer__icon {
+  display: flex;
+  justify-content: flex-start;
+  justify-content: center;
+  color: #ffff;
+  gap: 30px;
+}
+
+.footer__title-txt {
+  color: rgb(255, 255, 255);
+  margin: 10px;
+}
+
+.input {
+  width: 30px;
+  height: 30px;
+  margin-top: 20px;
+}
+.button {
+  width: 30px;
+  height: 30px;
+  color: #fff9f9;
+  background-color: blue;
+  border-color: blue;
+}
